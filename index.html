@@ -420,7 +420,7 @@ async function unlock(pw){const R=await raw();const k0=await crypto.subtle.impor
 function show(html,pw){html=html.replace('<head>','<head><script>window.GY_PW='+JSON.stringify(pw).replace(/</g,'\\u003c')+'<\/script>');
  try{history.replaceState(null,'','#'+target)}catch(e){}document.open();document.write(html);document.close()}
 const bg=document.getElementById('glbg'),f=document.getElementById('gl'),inp=document.getElementById('glin'),er=document.getElementById('gler');
-function ask(t){target=t;bg.classList.add('on');er.textContent='';setTimeout(()=>inp.focus(),30)}
+function ask(t){target=(t==='deco'?'suit':t);bg.classList.add('on');er.textContent='';setTimeout(()=>inp.focus(),30)}
 document.getElementById('glx').onclick=()=>bg.classList.remove('on');
 bg.addEventListener('click',e=>{if(e.target===bg)bg.classList.remove('on')});
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(!g||g.dataset.go==='home')return;e.preventDefault();e.stopPropagation();ask(g.dataset.go)},true);
