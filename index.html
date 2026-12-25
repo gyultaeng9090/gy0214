@@ -7,7 +7,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--acc:#dcdfe2;--acc2:#a9afb7;--ink:#2b3038;--navy:#2f3e5c;--sky:#2f4a6b}
 html,body{height:100%;overflow:hidden;background:#1d2026}
-body{font-family:Pretendard,"Noto Sans KR","Noto Sans CJK KR",sans-serif;color:var(--ink);display:flex;align-items:center;justify-content:center;transition:background .6s}
+body{font-family:Pretendard,"Noto Sans KR","Noto Sans CJK KR",sans-serif;color:var(--ink);display:flex;align-items:center;justify-content:center}
 body.t-home{background:#dfe9f3}body.t-crew{background:#2f3e5c}body.t-log{background:#23272e}body.t-gal{background:#e6e8eb}
 .mono{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace}.script{font-family:"Playfair Display","DejaVu Serif",serif;font-style:italic}
 #stage{width:1280px;height:800px;position:relative;overflow:hidden;transform-origin:center;flex:none}
@@ -15,14 +15,14 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 .c{display:flex;align-items:center;justify-content:center}
 .ko{padding-top:1px}
 /* nav */
-nav{position:absolute;z-index:20;left:0;right:0;top:0;height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;transition:color .4s,background .4s}
+nav{position:absolute;z-index:20;left:0;right:0;top:0;height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 48px}
 .logo{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace;font-weight:700;letter-spacing:3px;font-size:15px;cursor:pointer}.logo b{color:var(--acc)}
 nav ul{display:flex;gap:6px;list-style:none}
-nav li{height:34px;padding:0 16px;border-radius:17px;font-size:14px;cursor:pointer;transition:background .25s,color .25s}
+nav li{height:34px;padding:0 16px;border-radius:17px;font-size:14px;cursor:pointer}
 nav li:hover{background:rgba(127,140,160,.16)}nav li.on{background:var(--acc);color:#fff}
 .n-lt nav{color:var(--sky)}.n-dk nav{color:#d5dbe5}.n-log nav{color:#b9bdc4;background:#1d2026;border-bottom:1px solid #30343b}.n-log .logo,.n-dk .logo{color:#ece6d2}
-.page{position:absolute;inset:0;opacity:0;visibility:hidden;content-visibility:hidden;transition:opacity .5s,visibility .5s,content-visibility .5s allow-discrete}
-.page.on{opacity:1;visibility:visible;content-visibility:visible}
+.page{position:absolute;inset:0;opacity:0;visibility:hidden;content-visibility:hidden;transition:none}
+.page.on{opacity:1;visibility:visible;content-visibility:visible;transition:none}
 /* ---------- HOME ---------- */
 #home{background:linear-gradient(180deg,#c6dbef 0%,#e9f0f7 58%,#f6eee2 100%)}
 .cloud{position:absolute;background:#fff;border-radius:80px;opacity:.85;animation:drift linear infinite}
