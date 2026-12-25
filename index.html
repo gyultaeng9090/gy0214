@@ -424,7 +424,7 @@ nav li:not([data-go="home"]):not(.on){opacity:.55}
 </form></div>
 <script>/*gy-fit*/(function(){function fit(){const st=document.getElementById('stage');if(st)st.style.transform='scale('+Math.min(innerWidth/1280,innerHeight/800)+')'}addEventListener('resize',fit);fit()})();</script>
 <script>/*gy-lock*/(function(){
-let RAW=null;async function raw(){if(RAW)return RAW;const bs=await Promise.all(['site1.bin','site2.bin'].map(u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()})));const a=new Uint8Array(bs[0].byteLength+bs[1].byteLength);a.set(new Uint8Array(bs[0]),0);a.set(new Uint8Array(bs[1]),bs[0].byteLength);return RAW=a}let target='crew';
+let RAW=null;async function raw(){if(RAW)return RAW;const bs=await Promise.all(['site1.bin','site2.bin'].map(u=>fetch(u+'?v=5d6ee3afa9').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()})));const a=new Uint8Array(bs[0].byteLength+bs[1].byteLength);a.set(new Uint8Array(bs[0]),0);a.set(new Uint8Array(bs[1]),bs[0].byteLength);return RAW=a}let target='crew';
 const ub=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 async function unlock(pw){const R=await raw();const k0=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
  const k=await crypto.subtle.deriveKey({name:'PBKDF2',salt:R.slice(0,16),iterations:150000,hash:'SHA-256'},k0,{name:'AES-GCM',length:256},false,['decrypt']);
